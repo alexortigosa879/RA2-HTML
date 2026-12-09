@@ -12,7 +12,8 @@
 <body>
     <header>
         <nav>
-            <img src="https://raw.githubusercontent.com/CER-Laura/recursos/refs/heads/main/portada.webp" alt="Explora el futur" title="Artificial intelligence" width="750" height="310">
+            <img src="https://raw.githubusercontent.com/CER-Laura/recursos/refs/heads/main/portada.webp"
+                alt="Explora el futur" title="Artificial intelligence" width="750" height="310">
             <ul>
                 <li><a href="#veo">Ir a Veo</a></li>
                 <li><a href="#chatgpt">Ir a ChatGPT</a></li>
@@ -29,7 +30,8 @@
                     creació de vídeo amb intel·ligència artificial desenvolupada per tercers que integra els models de
                     Google (Veo 3 i Veo 3.1) mitjançant la seva API oficial. Es un model que l'utilitzen, Davinichi,
                     OpenArt....</p>
-                <img src="https://superprompt.com/images/tools/veo.png" alt="Logo de Veo" title="Entrar a Veo" width="100" height="100">
+                <img src="https://superprompt.com/images/tools/veo.png" alt="Logo de Veo" title="Entrar a Veo"
+                    width="100" height="100">
             </article>
             <article>
                 <h2 id="chatgpt">ChatGPT</h2>
@@ -37,7 +39,8 @@
                     d'intel·ligència artificial conversacional desenvolupada per OpenAI, disponible per a web,
                     ordinadors (Windows i macOS) i dispositius mòbils (iOS i Android). Funciona com un assistent virtual
                     multifunció basat en grans models de llenguatge.</p>
-                <img src="https://cdn.freebiesupply.com/logos/large/2x/chatgpt-symbol.png" alt="Logo de ChatGPT" title="Entrar a ChatGPT" width="100" height="100">
+                <img src="https://cdn.freebiesupply.com/logos/large/2x/chatgpt-symbol.png" alt="Logo de ChatGPT"
+                    title="Entrar a ChatGPT" width="100" height="100">
             </article>
             <article>
                 <h2 id="notion-ia">Notion IA</h2>
@@ -45,39 +48,72 @@
                     d'intel·ligència artificial integrats directament dins l'aplicació de productivitat Notion
                     (disponible a web, Windows, macOS, iOS i Android). Ajuda a escriure esborranys des de zero,
                     continuar textos, corregir l'ortografia.</p>
-                <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/notion.png" alt="Logo de Notion IA" title="Entrar a Notion IA" width="100" height="100">
+                <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/notion.png"
+                    alt="Logo de Notion IA" title="Entrar a Notion IA" width="100" height="100">
             </article>
             <h1>Comparativa d'eines d'IA</h1>
-                <table border="1">
-                    <tr>
-                        <th rowspan="2" align="center">Categoria</th>
-                        <th rowspan="2" align="center">Eines d'IA</th>
-                        <th colspan="2" align="center">Plans disponibles</th>
-                    </tr>
-                    <tr>
-                        <th>Gratuït</th>
-                        <th>De pagament</th>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Text i Codi</td>
-                        <td>ChatGPT</td>
-                        <td>SI</td>
-                        <td>20 €/mes</td>
-                    </tr>
-                    <tr>
-                        <td>Notion IA</td>
-                        <td>SI</td>
-                        <td>10 €/mes</td>
-                    </tr>
-                    <tr>
-                        <td>Imatge</td>
-                        <td>Veo IA</td>
-                        <td>SI</td>
-                        <td>20 €/mes</td>
-                    </tr>
-                </table>
+            <table border="1">
+                <tr>
+                    <th rowspan="2" align="center">Categoria</th>
+                    <th rowspan="2" align="center">Eines d'IA</th>
+                    <th colspan="2" align="center">Plans disponibles</th>
+                </tr>
+                <tr>
+                    <th>Gratuït</th>
+                    <th>De pagament</th>
+                </tr>
+                <tr>
+                    <td rowspan="2">Text i Codi</td>
+                    <td>ChatGPT</td>
+                    <td>SI</td>
+                    <td>20 €/mes</td>
+                </tr>
+                <tr>
+                    <td>Notion IA</td>
+                    <td>SI</td>
+                    <td>10 €/mes</td>
+                </tr>
+                <tr>
+                    <td>Imatge</td>
+                    <td>Veo IA</td>
+                    <td>SI</td>
+                    <td>20 €/mes</td>
+                </tr>
+            </table>
         </section>
-        <section></section>
+        <section>
+            <h1>Deixa la teva valoració</h1>
+            <form action="submit" method="post">
+                <label for="nom">Nom: </label>
+                <input type="text" name="nom" id="nom" placeholder="Escriu el teu nom"><br></br>
+                <label for="correu">Correu electrònic: </label>
+                <input type="text" name="correu" id="correu" placeholder="exemple@gmail.com"><br><br>
+                <label for="IA">Quina IA vols valorar?</label>
+                <select name="IA" id="IA">
+                    <option value="veo">Veo IA</option>
+                    <option value="chatgpt">ChatGPT</option>
+                    <option value="notion">Notion IA</option>
+                </select>
+                <br><br>
+                <p>Com valores aquesta IA?</p>
+                <input type="radio" name="valoració" id="excel·lent" value="excel·lent">
+                <label for="excel·lent">Excel·lent</label>
+                <input type="radio" name="valoració" id="bona" value="bona">
+                <label for="bona">Bona</label>
+                <input type="radio" name="valoració" id="millorable" value="millorable">
+                <label for="millorable">Millorable</label>
+                <br></br>
+                <label for="comentari">Comentari:</label>
+                <br></br>
+                <textarea id="comentari" name="comentari" rows="4" cols="50" placeholder="Escriu aquí els teus comentaris..."></textarea>
+                <br></br>
+                <input type="checkbox" name="novetats" id="novetats" value="novetatas">
+                <label for="novetats">Vull rebre novetats sobre IA</label>
+                <br></br>
+                <label for="enviar"></label>
+                <input type="button" id="enviar" value="Enviar">
+            </form>
+        </section>
         <h1>Resum de la web</h1>
         <p><u>Llista numerada de les millors IAs:</u></p>
         <aside>
